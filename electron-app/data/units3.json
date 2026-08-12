@@ -1,0 +1,22 @@
+{
+  "units": [
+    {
+      "id": 1,
+      "name": "1",
+      "unitSpec": "Охрана важных государственных объектов и спецгрузов",
+      "adress": "1",
+      "coordinates": {
+        "latitude": 49.98196041108363,
+        "longitude": 73.2543092600409
+      }
+    },
+    {
+      "id": 2,
+      "name": "weqwe",
+      "unitSpec": "Военная часть специального назначения",
+      "adress": "wqeqweqwe",
+      "coordinates": null
+    }
+  ],
+  "statistics": []
+}

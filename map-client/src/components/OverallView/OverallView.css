@@ -1,0 +1,33 @@
+.overall {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+}
+
+.overall-text {
+  padding: 6px;
+}
+
+.overall-common {
+  width: 900px;
+  padding: 10px 20px;
+  padding-bottom: 24px;
+  background-color: #fcfcfc;
+  border-radius: 10px;
+  color: #000;
+  box-shadow: 0 2px 3px 1px #33333350;
+}
+
+.overall-data {
+  font-weight: 600;
+}
+
+.line-charts {
+  display: flex;
+  flex-wrap: wrap;
+}
+.line-chart {
+  width: 50%;
+}

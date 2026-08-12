@@ -1,0 +1,44 @@
+.analytics {
+  padding: 20px 10px;
+}
+
+.statless-units-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 20px;
+  background-color: #fff3e7;
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+.statless-units-card {
+  border-radius: 6px;
+  padding: 6px 10px;
+  background-color: #ffcdc3;
+}
+
+.statless-units-text {
+  color: rgb(135, 25, 1);
+}
+
+.analytics-warning {
+  width: 100%;
+  height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.analytics-warning-container {
+  height: 50%;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff9ea;
+  border-radius: 10px;
+  box-shadow: 0 2px 2px 3px #00000013;
+}

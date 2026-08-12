@@ -1,0 +1,16 @@
+.unit-name {
+  border: none;
+  background: none;
+  color: #274876;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.2s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.unit-name:hover {
+  color: #1b1b1b;
+}
+
+.agtable-container {
+  margin: 20px 0;
+}

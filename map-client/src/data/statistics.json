@@ -1,0 +1,105 @@
+{
+  "statistics": [
+    {
+      "unitId": 1,
+      "stats": {
+        "2025": {
+          "commander": "Омаров Рауан Сарсенгалиевич",
+          "totalPersonnel": 525,
+          "traumNum": 10,
+          "adminOffNum": 10,
+          "crimOffNum": 4,
+          "securityCamNum": 76,
+          "requiredCamNum": 30,
+          "psycholigistsNum": 3
+        },
+        "2026": {
+          "commander": "Омаров Рауан Сарсенгалиевич",
+          "totalPersonnel": 540,
+          "traumNum": 12,
+          "adminOffNum": 6,
+          "crimOffNum": 3,
+          "securityCamNum": 78,
+          "requiredCamNum": 24,
+          "psycholigistsNum": 3
+        }
+      }
+    },
+    {
+      "unitId": 2,
+      "stats": {
+        "2025": {
+          "commander": "Қырғызбаев Мақсат Калиевич",
+          "totalPersonnel": 447,
+          "traumNum": 10,
+          "adminOffNum": 8,
+          "crimOffNum": 4,
+          "securityCamNum": 45,
+          "requiredCamNum": 24,
+          "psycholigistsNum": 2
+        },
+        "2026": {
+          "commander": "Қырғызбаев Мақсат Калиевич",
+          "totalPersonnel": 460,
+          "traumNum": 14,
+          "adminOffNum": 7,
+          "crimOffNum": 2,
+          "securityCamNum": 50,
+          "requiredCamNum": 20,
+          "psycholigistsNum": 2
+        }
+      }
+    },
+    {
+      "unitId": 3,
+      "stats": {
+        "2025": {
+          "commander": "Усербаев Данияр Усербаевич",
+          "totalPersonnel": 324,
+          "traumNum": 5,
+          "adminOffNum": 14,
+          "crimOffNum": 4,
+          "securityCamNum": 40,
+          "requiredCamNum": 10,
+          "psycholigistsNum": 1
+        },
+        "2026": {
+          "commander": "Усербаев Данияр Усербаевич",
+          "totalPersonnel": 313,
+          "traumNum": 4,
+          "adminOffNum": 10,
+          "crimOffNum": 1,
+          "securityCamNum": 42,
+          "requiredCamNum": 12,
+          "psycholigistsNum": 2
+        }
+      }
+    },
+
+    {
+      "unitId": 4,
+      "stats": {
+        "2025": {
+          "commander": "Баглан Талгатович",
+          "totalPersonnel": 234,
+          "traumNum": 2,
+          "adminOffNum": 10,
+          "crimOffNum": 2,
+          "securityCamNum": 20,
+          "requiredCamNum": 8,
+          "psycholigistsNum": 1
+        },
+        "2026": {
+          "commander": "Баглан Талгатович",
+          "totalPersonnel": 250,
+          "traumNum": 4,
+          "adminOffNum": 6,
+          "crimOffNum": 2,
+          "securityCamNum": 22,
+          "requiredCamNum": 10,
+          "psycholigistsNum": 1
+        }
+      }
+    }
+  ]
+}

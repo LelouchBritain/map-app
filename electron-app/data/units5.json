@@ -1,0 +1,181 @@
+{
+  "units": [
+    {
+      "id": 1,
+      "name": "Воиская часть 5451",
+      "unitSpec": "Охрана общественного порядка и обеспечение безопасности",
+      "adress": "г. Караганда, сев. Промзона 042 учетный квартал 8 участок/1",
+      "coordinates": { "longitude": 73.218, "latitude": 49.877 }
+    },
+    {
+      "id": 2,
+      "name": "Воиская часть 6505",
+      "unitSpec": "Охрана важных государственных объектов и спецгрузов",
+      "adress": "г. Караганда, ул. Сатпаева 93/2",
+      "coordinates": { "longitude": 73.102, "latitude": 49.825 }
+    },
+    {
+      "id": 3,
+      "name": "Воиская часть 5516",
+      "unitSpec": "Охрана важных государственных объектов и спецгрузов",
+      "adress": "г. Темиртау, ул. Мичурина 3Б",
+      "coordinates": { "longitude": 73.006, "latitude": 50.064 }
+    },
+    {
+      "id": 4,
+      "name": "Воиская часть 52859",
+      "unitSpec": "Министерство по чрезвычайным ситуациям",
+      "adress": "область Ұлытау, г. Жезказган, улица К. Сатпаева, дом 80",
+      "coordinates": { "longitude": 73.082, "latitude": 49.905 }
+    },
+    {
+      "id": 5,
+      "name": "111",
+      "unitSpec": "Охрана важных государственных объектов и спецгрузов",
+      "adress": "111",
+      "coordinates": {
+        "longitude": 73.27906714491778,
+        "latitude": 50.06666003061776
+      }
+    },
+    {
+      "id": 6,
+      "name": "22131",
+      "unitSpec": "Охрана важных государственных объектов и спецгрузов",
+      "adress": "213123",
+      "coordinates": null
+    }
+  ],
+  "stats": [
+    {
+      "id": 1,
+      "unitId": 1,
+      "year": 2025,
+      "commander": "Омаров Рауан Сарсенгалиевич",
+      "totalPersonnel": 510,
+      "traumNum": 10,
+      "adminOffNum": 10,
+      "crimOffNum": 4,
+      "securityCamNum": 76,
+      "requiredCamNum": 30,
+      "psycholigistsNum": 3
+    },
+    {
+      "id": 2,
+      "unitId": 1,
+      "year": 2026,
+      "commander": "Омаров Рауан Сарсенгалиевич",
+      "totalPersonnel": 540,
+      "traumNum": 12,
+      "adminOffNum": 6,
+      "crimOffNum": 3,
+      "securityCamNum": 78,
+      "requiredCamNum": 24,
+      "psycholigistsNum": 3
+    },
+    {
+      "id": 3,
+      "unitId": 2,
+      "year": 2025,
+      "commander": "Қырғызбаев Мақсат Калиевич",
+      "totalPersonnel": 447,
+      "traumNum": 10,
+      "adminOffNum": 8,
+      "crimOffNum": 4,
+      "securityCamNum": 45,
+      "requiredCamNum": 24,
+      "psycholigistsNum": 2
+    },
+    {
+      "id": 4,
+      "unitId": 2,
+      "year": 2026,
+      "commander": "Қырғызбаев Мақсат Калиевич",
+      "totalPersonnel": 460,
+      "traumNum": 14,
+      "adminOffNum": 7,
+      "crimOffNum": 2,
+      "securityCamNum": 50,
+      "requiredCamNum": 20,
+      "psycholigistsNum": 2
+    },
+    {
+      "id": 5,
+      "unitId": 3,
+      "year": 2025,
+      "commander": "Усербаев Данияр Усербаевич",
+      "totalPersonnel": 324,
+      "traumNum": 5,
+      "adminOffNum": 14,
+      "crimOffNum": 4,
+      "securityCamNum": 40,
+      "requiredCamNum": 10,
+      "psycholigistsNum": 1
+    },
+    {
+      "id": 6,
+      "unitId": 3,
+      "year": 2026,
+      "commander": "Усербаев Данияр Усербаевич",
+      "totalPersonnel": 313,
+      "traumNum": 4,
+      "adminOffNum": 10,
+      "crimOffNum": 1,
+      "securityCamNum": 42,
+      "requiredCamNum": 12,
+      "psycholigistsNum": 2
+    },
+    {
+      "id": 7,
+      "unitId": 4,
+      "year": 2025,
+      "commander": "Баглан Талгатович",
+      "totalPersonnel": 234,
+      "traumNum": 2,
+      "adminOffNum": 10,
+      "crimOffNum": 2,
+      "securityCamNum": 20,
+      "requiredCamNum": 8,
+      "psycholigistsNum": 1
+    },
+    {
+      "id": 8,
+      "unitId": 4,
+      "year": 2026,
+      "commander": "Баглан Талгатович",
+      "totalPersonnel": 250,
+      "traumNum": 4,
+      "adminOffNum": 6,
+      "crimOffNum": 2,
+      "securityCamNum": 22,
+      "requiredCamNum": 10,
+      "psycholigistsNum": 1
+    },
+    {
+      "id": 9,
+      "unitId": 2,
+      "year": 2024,
+      "commander": "АААА",
+      "totalPersonnel": 300,
+      "traumNum": 13,
+      "adminOffNum": 32,
+      "crimOffNum": 23,
+      "securityCamNum": 23,
+      "requiredCamNum": 23,
+      "psycholigistsNum": 23
+    },
+    {
+      "id": 10,
+      "unitId": 6,
+      "year": 2026,
+      "commander": "asafsdf",
+      "totalPersonnel": 213,
+      "traumNum": 213,
+      "adminOffNum": 23,
+      "crimOffNum": 23,
+      "securityCamNum": 3,
+      "requiredCamNum": 23,
+      "psycholigistsNum": 23
+    }
+  ]
+}

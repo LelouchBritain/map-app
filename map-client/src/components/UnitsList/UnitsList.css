@@ -1,0 +1,39 @@
+.units {
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.new-mark-dialog {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  padding: 10px 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list {
+  height: 240px;
+  overflow-y: auto;
+  background-color: #effefe;
+  border-radius: 10px;
+  border: 1px solid rgb(206, 230, 206);
+}
+
+.marked-list {
+  height: 400px;
+}
+
+.new-mark-btns {
+  display: flex;
+  gap: 20px;
+}

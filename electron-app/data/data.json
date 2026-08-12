@@ -1,0 +1,1069 @@
+{
+  "units": [
+    {
+      "id": 1,
+      "name": "Воинская часть МО РК 77070 (Управление командующего войсками регионального командования «Астана») БИН-020740003449",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Сейфулина 13 тел дежурный: 8-7212-41-54-44 тел факс: 8-7212-41-81-12 тел комм: 8-7212-41-54-44",
+      "coordinates": {
+        "longitude": 73.062711,
+        "latitude": 49.807198
+      }
+    },
+    {
+      "id": 2,
+      "name": "Воинская часть МО РК  85510 (узел связи) БИН 180540010139",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Винницкая 50. тел дежурный: 8-7212-78-22-05",
+      "coordinates": {
+        "longitude": 73.202783,
+        "latitude": 49.856455
+      }
+    },
+    {
+      "id": 3,
+      "name": "Воинская часть МО РК 46298 (штабная рота Управления РгК «Астана»)",
+      "unitSpec": "Министерство обороны",
+      "adress": "г.Караганда, ул. Сейфулина 13. тел дежурный: 8-7212-41-68-89 тел факс: 8-7212-41-81-12 тел комм: 8-7212-41-54-44",
+      "coordinates": {
+        "longitude": 73.0583953857422,
+        "latitude": 49.80655044922783
+      }
+    },
+    {
+      "id": 4,
+      "name": "Воинская часть МО РК 31775 БИН-971240003153",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Винницкая 50. тел дежурный: 8-7212-37-16-77 факс: 8-7212-37-16-32",
+      "coordinates": {
+        "longitude": 73.20362091064455,
+        "latitude": 49.85460733489607
+      }
+    },
+    {
+      "id": 5,
+      "name": "Воинская часть МО РК 35835/ 4777 БИН-971240003567",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Абай, Карагандинская область, учетный квартал 032 строения 1 тел. дежурный: 8-72131-4-35-23 факс: 8-72131-4-35-23",
+      "coordinates": {
+        "longitude": 72.861979,
+        "latitude": 49.631562
+      }
+    },
+    {
+      "id": 6,
+      "name": "Воинская часть МО РК 36352 БИН-110240010313",
+      "unitSpec": "Министерство обороны",
+      "adress": "пгт. Спасск, Абайский район, Карагандинская область тел. дежурный: 8-7212-43-70-34 тел. факс.: 8-7212-43-70-34",
+      "coordinates": {
+        "longitude": 73.276849,
+        "latitude": 49.536323
+      }
+    },
+    {
+      "id": 7,
+      "name": "Воинская часть МО РК 92835 БИН - 070340014249",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Абай, Карагандинская область, ул. Степная -5. тел дежурный: 8-72131-4-33-85 факс: 8-72131-4-33-85",
+      "coordinates": {
+        "longitude": 72.792997,
+        "latitude": 49.654246
+      }
+    },
+    {
+      "id": 8,
+      "name": "РГУ «Воинская часть МО РК 44803» ПВО СВО ВС РК      БИН--990240005824",
+      "unitSpec": "Министерство обороны",
+      "adress": "Республика Казахстан, Карагандинская область, город Сарань, улица Кужанова, 9 город Сарань, РТИ Промзона 9 тел. Дежурный: 8-72137-3-20-21 коммутатор: 8-72137-3-13-95 факс: 8-72137-3-12-28",
+      "coordinates": {
+        "longitude": 72.829024,
+        "latitude": 49.804646
+      }
+    },
+    {
+      "id": 9,
+      "name": "Воинская часть МО РК 55524 БИН-980140004513",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Темиртау ул.Сарыарка, д.54 тел дежурный: 8-7213-95-91-67 тел факс: 8-7213-95-91-67",
+      "coordinates": {
+        "longitude": 72.911844,
+        "latitude": 50.055292
+      }
+    },
+    {
+      "id": 10,
+      "name": "Воинская часть МО РК 50185 Аэропорт «Сары-Арка» БИН-010340002008",
+      "unitSpec": "Министерство обороны",
+      "adress": "Республика Казахстан, Карагандинская область, Бұхар-Жырауский район , поселок Ботақара, аэропорт «Сары-Арка» Тел. Дежурный: 8-7212-33-511 Коммутатор: +7-7212-43-65-05 Факс: 8-7212-43-11-73",
+      "coordinates": {
+        "longitude": 73.329837,
+        "latitude": 49.675378
+      }
+    },
+    {
+      "id": 11,
+      "name": "Военный лазарет города Караганды БИН-971240002254",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Ермекова, д.65 тел дежурный: 8-7212-43-15-44 тел факс: 8-7212-43-22-85 эрикс 40166",
+      "coordinates": {
+        "longitude": 73.077084,
+        "latitude": 49.784674
+      }
+    },
+    {
+      "id": 12,
+      "name": "Карагандинская РЭЧ БИН-700240000012",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Белинского 16 тел диспетчер: 8-7212-37-94-87 тел факс: 8-7212-37-93-79",
+      "coordinates": {
+        "longitude": 73.199849,
+        "latitude": 49.876525
+      }
+    },
+    {
+      "id": 13,
+      "name": "Комендатура военных сообщений железнодорожного участка и станции Караганда МО РК",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Серова 81. тел дежурный: 8-7212-93-32-54 тел факс: 8-7212-93-32-54",
+      "coordinates": {
+        "longitude": 73.217215,
+        "latitude": 49.968921
+      }
+    },
+    {
+      "id": 14,
+      "name": "Военная кафедра «НАО» Карагандинского технического университета",
+      "unitSpec": "Образование",
+      "adress": "г. Караганда, ул. Бульвар Мира 56. тел приемная: 8-7212-56-51-92 тел коммутатор: 8-7212-56-59-35  Фактический адрес: Военная кафедра, г. Караганда ул. Юбилейная  33. тел дежурный: 8-7212-30-94-38 приемная: 30-94-37 тел факс: 8-7212-44-08-70",
+      "coordinates": {
+        "longitude": 82.593123,
+        "latitude": 49.970323
+      }
+    },
+    {
+      "id": 15,
+      "name": "Военная кафедра «НАО» Карагандинского медицинского университета",
+      "unitSpec": "Образование",
+      "adress": "г.Караганда, ул.Гоголя 40 тел дежурный: 8-7212-51-34-79 тел факс: 8-7212-51-89-31  Фактический адрес: Военная кафедра, г.Караганда ул. Алалыкина 7. тел дежурный: 8-7212-56-13-77",
+      "coordinates": {
+        "longitude": 73.10201,
+        "latitude": 49.813289
+      }
+    },
+    {
+      "id": 16,
+      "name": "Военная кафедра «НАО» Карагандинского университета им. Е.А. Букетова",
+      "unitSpec": "Образование",
+      "adress": "г.Караганда ул. Гоголя, 38 корпус №4, 1 этаж Тел.: 8-7212-51-38-20 Эл. адрес: vk_buketov@mail.ru",
+      "coordinates": {
+        "longitude": 73.101888,
+        "latitude": 49.814284
+      }
+    },
+    {
+      "id": 17,
+      "name": "Филиал РГКП «Военно-техническая школа МО РК» БИН-001041001560",
+      "unitSpec": "Образование",
+      "adress": "г. Караганда, ул. Архитектурная 12. тел дежурный: 8-7212-35-58-28 тел факс: 8-7212-45-89-36 деж КПП: 35-59-21",
+      "coordinates": {
+        "longitude": 73.188339,
+        "latitude": 49.879691
+      }
+    },
+    {
+      "id": 18,
+      "name": "Командование РгК «Орталык» НГ МВД РК 6800 БИН-970840002749",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г.Караганда, ул.Комиссарова 34А. тел дежурный: 8-7212-46-40-00 тел факс: 8-7212-46-40-10 комм: 8-7212-46-40-10",
+      "coordinates": {
+        "longitude": 73.084977,
+        "latitude": 49.798086
+      }
+    },
+    {
+      "id": 19,
+      "name": "Воинская часть НГ МВД РК 6505 БИН-970840001671",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Караганда, ул. Сатпаева 93/2 тел дежурный: 8-7212-33-55-06 тел факс: 8-7212-33-55-06 тел комм: 8-7212-33-55-06",
+      "coordinates": {
+        "longitude": 73.102325,
+        "latitude": 49.102325
+      }
+    },
+    {
+      "id": 20,
+      "name": "Воинская часть НГ МВД РК 5451 БИН-970840001868",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Караганда, сев. Промзона 042 учетный квартал 8 участок/1 тел дежурный: 8-7212-21-13-12  тел факс: 8-7212-21-12-01 тел комм: 8-7212-78-96-00 400931 узел связи",
+      "coordinates": {
+        "longitude": 73.218277,
+        "latitude": 49.877888
+      }
+    },
+    {
+      "id": 21,
+      "name": "Воинская часть НГ МВД РК 5516 БИН-970840002779",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Темиртау, ул. Мичурина 3Б тел дежурный: 8-7213-98-07-01 тел факс: 8-7213-98-21-47",
+      "coordinates": {
+        "longitude": 73.006795,
+        "latitude": 50.064728
+      }
+    },
+    {
+      "id": 22,
+      "name": "РГУ «Воинская часть 52859 Министерства по чрезвычайным ситуациям Республики Казахстан» БИН-981040001786",
+      "unitSpec": "Министерство по чрезвычайным ситуациям",
+      "adress": "100020, Республика Казахстан, Карагандинская область, город Караганда, район им. Алихана Бокейхана, улица Зелинского, 34/2 тел. дежурный: 8-7212-36-13-09 8-708-036-13-09 коммутатор: 8-7212-53-15-86 факс: 53-15-86",
+      "coordinates": {
+        "longitude": 73.07991,
+        "latitude": 49.904028
+      }
+    },
+    {
+      "id": 23,
+      "name": "Департамент по делам обороны Карагандинской области  БИН-970840002035",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Ерубаева, д.9 тел дежурный: 8-7212-56-02-62 тел коммут.: 8-7212-56-33-56  факс.: 56-27-00",
+      "coordinates": {
+        "longitude": 73.084279,
+        "latitude": 49.817324
+      }
+    },
+    {
+      "id": 24,
+      "name": "Отдел по делам обороны Абайского района БИН-970940002247",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г.Абай,  ул.10 лет Независимости  Республики Казахстан -22. тел дежурный: 8-72131-4-27-62 тел факс: 8-72131-4-03-53",
+      "coordinates": {
+        "longitude": 72.85671,
+        "latitude": 49.63572
+      }
+    },
+    {
+      "id": 25,
+      "name": "Отдел по делам обороны Бухар-Жырауского района БИН-970940002227",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, пос. Ботакара, ул. Аблайхана -31. тел дежурный: 8-72154-2-12-36 тел факс: 8-72154-2-12-36",
+      "coordinates": {
+        "longitude": 73.720023,
+        "latitude": 50.057451
+      }
+    },
+    {
+      "id": 26,
+      "name": "Отдел по делам обороны Жанааркинского  района БИН-9400740001197",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, пос. Атасу, Транспортный квартал 9  тел дежурный: 8-71030-2-71-66 тел факс: 8-71030-2-71-66",
+      "coordinates": {
+        "longitude": 71.648652,
+        "latitude": 48.684303
+      }
+    },
+    {
+      "id": 27,
+      "name": "Управление по делам обороны г. Жезказган БИН-970940002336",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Жезказган, ул. Амралина - 26. тел дежурный: 8-7102-72-33-35 тел факс: 8-7102-72-33-35",
+      "coordinates": {
+        "longitude": 67.708529,
+        "latitude": 47.790011
+      }
+    },
+    {
+      "id": 28,
+      "name": "Отдел по делам обороны г. Каражал БИН-970940001912",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Каражал ул. Тоимбекова– 8. тел дежурный: 8-71032-2-65-90 тел факс: 8-71032-2-65-90",
+      "coordinates": {
+        "longitude": 70.792974,
+        "latitude": 48.001658
+      }
+    },
+    {
+      "id": 29,
+      "name": "Отдел по делам обороны Каркаралинского района БИН-970940002544",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г.Каркаралинск, ул. Бокейханова– 22. тел дежурный: 8-72146-3-17-07 тел факс: 8-72146-3-16-71",
+      "coordinates": {
+        "longitude": 75.462586,
+        "latitude": 49.412721
+      }
+    },
+    {
+      "id": 30,
+      "name": "Отдел по делам обороны Нуринского района БИН-970940001883",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, п. Киевка, ул. Талжанова - 15. тел дежурный: 8-72144-2-26-90 тел факс: 8-72144-2-26-90",
+      "coordinates": {
+        "longitude": 71.574753,
+        "latitude": 50.262953
+      }
+    },
+    {
+      "id": 31,
+      "name": "Отдел по делам обороны А. Бокейхана района г.Караганды БИН-970940002069",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Магнитогорская, 32. тел дежурный: 8-7212-35-79-14 тел факс: 8-7212-35-79-15",
+      "coordinates": {
+        "longitude": 73.197461,
+        "latitude": 49.880975
+      }
+    },
+    {
+      "id": 32,
+      "name": "Отдел по делам обороны Осакаровского района БИН-970940002069",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, п. Осакаровка, ул. Шахматная 110 . тел дежурный: 8-72149-4-10-43 тел факс: 8-72149-4-10-43",
+      "coordinates": {
+        "longitude": 72.578932,
+        "latitude": 50.564599
+      }
+    },
+    {
+      "id": 33,
+      "name": "Отдел по делам обороны имени Казыбек би г.Караганды БИН-970840001710",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Пригородная 7. тел дежурный: 8-7212-56-17-58 тел факс: 8-7212-56-37-30",
+      "coordinates": {
+        "longitude": 73.121547,
+        "latitude": 49.820555
+      }
+    },
+    {
+      "id": 34,
+      "name": "Отдел по делам обороны г. Сарань БИН-970940001704",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Сарань, ул. Победы 26. 101200 индекс тел дежурный: 8-72137-7-69-35 тел факс: 8-72137-7-68-47",
+      "coordinates": {
+        "longitude": 72.818347,
+        "latitude": 49.793727
+      }
+    },
+    {
+      "id": 35,
+      "name": "Отдел по делам обороны г. Сатпаев БИН-040740003482",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Сатпаев, ул. Гурбы 102. тел дежурный: 8-71063-3-32-52 тел факс: 8-71063-3-32-52",
+      "coordinates": {
+        "longitude": 67.528098,
+        "latitude": 47.903152
+      }
+    },
+    {
+      "id": 36,
+      "name": "Управление по делам обороны г. Темиртау БИН-970940002792",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Темиртау, ул. Абая 11. тел дежурный: 8-7213-44-57-10 тел факс: 8-7213-44-57-10",
+      "coordinates": {
+        "longitude": 72.982423,
+        "latitude": 50.056361
+      }
+    },
+    {
+      "id": 37,
+      "name": "Отдел по делам обороны Улытауского района БИН-050440014895",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Улытау ул. Абая 17. тел дежурный: 8-71035-2-14-71 тел факс: 8-71035-2-14-71",
+      "coordinates": {
+        "longitude": 67.005896,
+        "latitude": 48.652897
+      }
+    },
+    {
+      "id": 38,
+      "name": "Отдел по делам обороны г. Шахтинск БИН-970940001992",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г.Шахтинск, ул.К.Маркса строение 105. тел дежурный: 8-72156-5-08-39 тел факс: 8-72156-5-08-39",
+      "coordinates": {
+        "longitude": 72.583458,
+        "latitude": 49.706248
+      }
+    },
+    {
+      "id": 39,
+      "name": "Объединенный отдел по делам обороны Шетского района БИН-970840002035",
+      "unitSpec": "Министерство обороны",
+      "adress": "Карагандинская область, г. Аксу-Аюлы ул. Жонкуты би 12. тел дежурный: 8-71031-2-13-16 тел факс: 8-71031-2-13-16",
+      "coordinates": {
+        "longitude": 73.662232,
+        "latitude": 48.76397
+      }
+    },
+    {
+      "id": 40,
+      "name": "Управление военной полиции Карагандинского гарнизона БИН-050440012551",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Штурманская 3. тел дежурный: 8-7212-42-20-75 тел факс: 8-7212-42-20-75",
+      "coordinates": {
+        "longitude": 73.134574,
+        "latitude": 49.803665
+      }
+    },
+    {
+      "id": 41,
+      "name": "Карагандинский отдел Центрального регионального военно-следственного управления",
+      "unitSpec": "Министерство обороны",
+      "adress": "г. Караганда, ул. Мустафина 18/3. тел дежурный: 8-7212-56-90-64 тел факс: 8-7212-56-15-67",
+      "coordinates": {
+        "longitude": 73.112508,
+        "latitude": 49.819557
+      }
+    },
+    {
+      "id": 42,
+      "name": "Управление военной полиции НГ МВД РК 6800",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Караганда, ул. Комиссарова 34А. тел дежурный: 8-7212-40-09-45 тел факс: 8-7212-40-09-32",
+      "coordinates": {
+        "longitude": 73.084235,
+        "latitude": 49.797725
+      }
+    },
+    {
+      "id": 43,
+      "name": "Служба военной полиции НГ МВД РК 6505",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Караганда, ул. Сатпаева 93/2 тел дежурный: 8-7212-33-55-06 тел факс: 8-7212-33-55-06",
+      "coordinates": {
+        "longitude": 73.102027,
+        "latitude": 49.825422
+      }
+    },
+    {
+      "id": 44,
+      "name": "Служба  военной полиции НГ МВД РК 5451",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Караганда, сев. Промзона 042 учетный квартал 8 участок. тел дежурный: 8-7212-78-69-00 тел факс: 8-7212-21-12-01",
+      "coordinates": {
+        "longitude": 73.22044372558595,
+        "latitude": 49.87695854271951
+      }
+    },
+    {
+      "id": 45,
+      "name": "Служба  военной полиции НГ МВД РК 5516",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Темиртау, ул. Мичурина 3Б тел дежурный: 8-7213-98-07-01 тел факс: 8-7213-98-21-47",
+      "coordinates": {
+        "longitude": 73.00964355468751,
+        "latitude": 50.06421239810647
+      }
+    },
+    {
+      "id": 46,
+      "name": "Отдел пограничного контроля г. Караганды ПС КНБ РК (в/ч 2014 Астана)",
+      "unitSpec": "Комитет национальной безопасности",
+      "adress": "г. Караганда, аэропорт «Сары-Арка»  тел дежурный: 8-7212-42-85-76 тел факс: 8-7212-42-85-76",
+      "coordinates": {
+        "longitude": 73.33614349365236,
+        "latitude": 49.67631389537618
+      }
+    },
+    {
+      "id": 47,
+      "name": "Отдел пограничного контроля г. Жезказган ПС КНБ РК (в/ч 2014 Астана)",
+      "unitSpec": "Комитет национальной безопасности",
+      "adress": "г. Жезказган, аэропорт тел дежурный: 8-7102-74-57-79 тел факс: 8-7102-74-57-59",
+      "coordinates": {
+        "longitude": 67.736652,
+        "latitude": 47.713631
+      }
+    },
+    {
+      "id": 48,
+      "name": "Отдел военной контрразведки КНБ РК по РгК «Астана»",
+      "unitSpec": "Комитет национальной безопасности",
+      "adress": "г. Караганда, ул. Сейфуллина 13 тел дежурный: 8-7212-41-88-69 40139 44-5363",
+      "coordinates": {
+        "longitude": 73.06148529052736,
+        "latitude": 49.805885733675105
+      }
+    },
+    {
+      "id": 49,
+      "name": "Отдел военной контрразведки КНБ РК по частям Сил воздушной обороны ВС РК Центрального региона",
+      "unitSpec": "Комитет национальной безопасности",
+      "adress": "г. Караганда, ул. Сейфулина, 13 тел дежурный: 8-7212-41-66-86",
+      "coordinates": {
+        "longitude": 73.05736541748048,
+        "latitude": 49.80522100899483
+      }
+    },
+    {
+      "id": 50,
+      "name": "Отдел военной контрразведки КНБ РК по Ргк «Орталық» НГ РК",
+      "unitSpec": "Комитет национальной безопасности",
+      "adress": "Караганда, ул. Комиссарова 34/1А тел коммутатор: 8-7212-46-40-10",
+      "coordinates": {
+        "longitude": 73.082613,
+        "latitude": 49.79796
+      }
+    },
+    {
+      "id": 51,
+      "name": "Республиканское государственное учреждение «Карагандинская республиканская школа Жас улан  имени дважды героя Советского Союза Т.Бегельдинова»  Министерства обороны Республики Казахстан, Департамент военного обучения и науки МО РК, город Караганда, БИН 950740000705",
+      "unitSpec": "Образование",
+      "adress": "Мустафина, 10 тел. дежурный: 8-7212-56-93-82, тел. факс: 56-11-61",
+      "coordinates": {
+        "longitude": 73.114287,
+        "latitude": 49.817229
+      }
+    },
+    {
+      "id": 52,
+      "name": "Воинская часть НГ МВД РК 5575 БИН: 250640030476",
+      "unitSpec": "Национальная гвардия",
+      "adress": "г. Жезказган, ул. Каныша Сатпаева, здание 80",
+      "coordinates": null
+    }
+  ],
+  "stats": [
+    {
+      "id": 1,
+      "unitId": 1,
+      "year": 2025,
+      "commander": "Ибраев Ержан Вакасович",
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": null,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 2,
+      "unitId": 2,
+      "year": 2025,
+      "commander": "Сейтжапаров Даулет Айдарович",
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": null,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 3,
+      "unitId": 3,
+      "year": 2025,
+      "commander": "Готфрид Юрий Георгевич",
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": null,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 4,
+      "unitId": 4,
+      "year": 2025,
+      "commander": "Бралинов Марат Абдумансурович",
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": null,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 5,
+      "unitId": 18,
+      "year": 2020,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 44,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 6,
+      "unitId": 18,
+      "year": 2021,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 45,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 7,
+      "unitId": 18,
+      "year": 2022,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 18,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 8,
+      "unitId": 18,
+      "year": 2023,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 41,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 9,
+      "unitId": 18,
+      "year": 2024,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 42,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 10,
+      "unitId": 18,
+      "year": 2025,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 36,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 11,
+      "unitId": 18,
+      "year": 2026,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 16,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 12,
+      "unitId": 52,
+      "year": 2020,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 13,
+      "unitId": 52,
+      "year": 2021,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 14,
+      "unitId": 52,
+      "year": 2022,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 15,
+      "unitId": 52,
+      "year": 2023,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 16,
+      "unitId": 52,
+      "year": 2024,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 17,
+      "unitId": 52,
+      "year": 2025,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 0,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 18,
+      "unitId": 52,
+      "year": 2026,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 3,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 19,
+      "unitId": 21,
+      "year": 2020,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 32,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 20,
+      "unitId": 21,
+      "year": 2021,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 91,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 21,
+      "unitId": 21,
+      "year": 2022,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 66,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 22,
+      "unitId": 21,
+      "year": 2023,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 58,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 23,
+      "unitId": 21,
+      "year": 2024,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 52,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 24,
+      "unitId": 21,
+      "year": 2025,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 50,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 25,
+      "unitId": 21,
+      "year": 2026,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 30,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 26,
+      "unitId": 19,
+      "year": 2020,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 124,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 27,
+      "unitId": 19,
+      "year": 2021,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 565,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 28,
+      "unitId": 19,
+      "year": 2022,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 358,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 29,
+      "unitId": 19,
+      "year": 2023,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 385,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 30,
+      "unitId": 19,
+      "year": 2024,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 599,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 31,
+      "unitId": 19,
+      "year": 2025,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 109,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 32,
+      "unitId": 19,
+      "year": 2026,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 42,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 33,
+      "unitId": 20,
+      "year": 2020,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 152,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 34,
+      "unitId": 20,
+      "year": 2021,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 143,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 35,
+      "unitId": 20,
+      "year": 2022,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 171,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 36,
+      "unitId": 20,
+      "year": 2023,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 165,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 37,
+      "unitId": 20,
+      "year": 2024,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 72,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 38,
+      "unitId": 20,
+      "year": 2026,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 25,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    },
+    {
+      "id": 39,
+      "unitId": 20,
+      "year": 2025,
+      "commander": null,
+      "totalPersonnel": null,
+      "traumNum": null,
+      "deathsNum": null,
+      "adminOffNum": 60,
+      "crimOffNum": null,
+      "securityCamNum": null,
+      "requiredCamNum": null,
+      "psycholigistsNum": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+.welcome {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("/bg-welcome-page.png");
+}
+
+.welcome-container {
+  width: 80%;
+  height: 80%;
+  background-color: #ffffffae;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px 2px #3737372d;
+  backdrop-filter: blur(10px);
+}
+
+.welcome-btns {
+  display: flex;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}

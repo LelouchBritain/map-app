@@ -1,0 +1,13 @@
+.weights-form-container {
+  padding: 10px;
+}
+
+.weights-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.weight-field {
+  width: 160px;
+}
